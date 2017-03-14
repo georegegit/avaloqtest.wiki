@@ -6,6 +6,7 @@
 Developing Metrics and KPI (Key Performance Indicators)
 
 Measures -> Metrics ->  KPIs  -> Critical Success Factors  -> Goals +Objectives
+
 Analyticsdata  -> techn Staff -> AnalyticsTeam -> MiddMngmt -> UpperMngmt
 
 AFPaaS for developers in a nutshell: 
