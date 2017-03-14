@@ -1,0 +1,8 @@
+AFPaaS for developers in a nutshell: 
+•	Starting this year, Avaloq will provide AFPaaS development environments (Development AFPboxes) to enable partners to freely configure and develop new BankletsTM and do styling by leveraging the Avaloq Front Development Kit.
+•	The Development AFPbox is a cloud-based full AFPaaS stack providing a real end-to-end environment with an Avaloq Core installation and synthetic data running in the back.
+•	Development AFPboxes can be requested through the AFPaaS self-service portal.
+•	The pricing model for the Development AFPbox is based on a monthly subscription with a minimal period of one month.
+•	Development AFPboxes will be available as of December 2016.
+
+Please register on developer.avaloq.com to request enablement and more information directly via the portal. 
