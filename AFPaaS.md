@@ -3,6 +3,10 @@
 -Help third party partners to develop on our AFP platform.
 -Create and manage Certification s for partners on Avaloqs platform.
 
+Developing Metrics and KPI (Key Performance Indicators)
+
+Measures -> Metrics ->  KPIs  -> Critical Success Factors  -> Goals +Objectives
+
 AFPaaS for developers in a nutshell: 
 •	Starting this year, Avaloq will provide AFPaaS development environments (Development AFPboxes) to enable partners to freely configure and develop new BankletsTM and do styling by leveraging the Avaloq Front Development Kit.
 •	The Development AFPbox is a cloud-based full AFPaaS stack providing a real end-to-end environment with an Avaloq Core installation and synthetic data running in the back.
