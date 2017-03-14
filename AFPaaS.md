@@ -1,3 +1,8 @@
+-Develop Banklets on Avaloq's front (AFP) platform using Avaloqs and various Third party APIs: Six Market data, Digital signature, mortgage advisor, digital cobrowsing etc.
+-Drive pilot development on AFP and AFPAAS.
+-Help third party partners to develop on our AFP platform.
+-Create and manage Certification s for partners on Avaloqs platform.
+
 AFPaaS for developers in a nutshell: 
 •	Starting this year, Avaloq will provide AFPaaS development environments (Development AFPboxes) to enable partners to freely configure and develop new BankletsTM and do styling by leveraging the Avaloq Front Development Kit.
 •	The Development AFPbox is a cloud-based full AFPaaS stack providing a real end-to-end environment with an Avaloq Core installation and synthetic data running in the back.
